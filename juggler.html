@@ -44,7 +44,7 @@ a.btn{text-decoration:none}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="34" height="34"></div><div><strong>PEKA NOTE</strong><small>ジャグラー実戦記録</small></div></div><div class="head-tools"><span class="version">ver.1.7</span><button class="help-btn" type="button" id="helpBtn" aria-label="使い方ガイドを開く">使い方</button></div></div></header>
+<header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="34" height="34"></div><div><strong>PEKA NOTE</strong><small>ジャグラー実戦記録</small></div></div><div class="head-tools"><span class="version">ver.1.9</span><button class="help-btn" type="button" id="helpBtn" aria-label="使い方ガイドを開く">使い方</button></div></div></header>
 <main>
 <div id="storageWarning" class="notice" hidden>データを読み込めませんでした。バックアップを確認してください。既存データの上書きを防ぐため、保存は停止しています。</div>
 <section id="entry" class="panel">
@@ -106,7 +106,7 @@ a.btn{text-decoration:none}
 <p>iPhoneはSafariでアプリを開き、共有メニューから「ホーム画面に追加」。AndroidはChromeのメニューから「ホーム画面に追加」または「アプリをインストール」を選びます。表示は端末やブラウザにより異なります。</p>
 <h3>2. 実戦を記録</h3>
 <ol><li>入力画面で日付、店舗・機種、台番号を設定。新しい店舗・機種は「＋追加」から登録できます。</li><li>自分が遊技した総回転数を入力します。</li><li>ボーナスは「内訳入力」または「合計のみ」を選択し、回数を入力します。</li><li>ぶどう回数と差枚を入力。未計測のぶどうは空欄でOKです。マイナス差枚は数値入力後に「−」で切り替えます。</li><li>「実戦データを保存」で記録します。</li></ol>
-<h3>簡易入力</h3><p>「簡易入力」を選ぶと、店舗・機種・差枚だけで保存できます。日付は今日が初期値で変更できます。回転数やボーナスは未計測のため確率集計に含めません。</p><h3>Xへのシェア</h3><p>ホームの今月・今年のペカリ数、または履歴の各記録にある「𝕏 シェア」をタップ。公開項目を選んで投稿文とPNG画像を確認し、X投稿画面へ移動できます。店舗名・台番号・差枚は初期状態で非公開です。画像は共有メニューまたはPNG保存から保存して添付してください。</p><h3>集計の累計差枚</h3><p>累計差枚は集計画面で確認できます。「非表示」を押すと、累計差枚・グラフ・機種別と店舗別の差枚欄を非表示にできます。設定は端末内に保存されます。履歴の個別差枚とシェアの公開設定には影響しません。</p><h3>遊技中の実戦モード</h3><p>台を設定して開始し、ボーナスごとに前回からのG数と種類を記録します。初回は自分の遊技開始から数えます。下書きは自動保存。終了時は最後のボーナス以降のG数と差枚を入力して保存すると、履歴と集計に反映されます。</p><h3>3. 履歴・収支集計</h3>
+<h3>簡易入力</h3><p>「簡易入力」を選ぶと、店舗・機種・差枚だけで保存できます。日付は今日が初期値で変更できます。回転数やボーナスは未計測のため確率集計に含めません。</p><h3>Xへのシェア</h3><p>ホームの今月・今年のペカリ数、または履歴の各記録にある「𝕏 シェア」をタップ。公開項目を選んで投稿文とPNG画像を確認し、X投稿画面へ移動できます。店舗名・台番号・差枚は初期状態で非公開です。画像は共有メニューまたはPNG保存から保存して添付してください。実戦モードで保存した記録はボーナス履歴も共有できます。履歴画像は20件ごとに分かれ、ページごとに保存できます。</p><h3>集計の累計差枚</h3><p>累計差枚は集計画面で確認できます。「非表示」を押すと、累計差枚・グラフ・機種別と店舗別の差枚欄を非表示にできます。設定は端末内に保存されます。履歴の個別差枚とシェアの公開設定には影響しません。</p><h3>遊技中の実戦モード</h3><p>台を設定して開始し、ボーナスごとに前回からのG数と種類を記録します。初回は自分の遊技開始から数えます。下書きは自動保存。終了時は最後のボーナス以降のG数と差枚を入力して保存すると、履歴と集計に反映されます。</p><h3>3. 履歴・収支集計</h3>
 <p>「履歴」で過去の記録を確認・編集・削除できます。「集計」では月間・年間・全期間や店舗・機種別の差枚、回数、確率を表示します。内訳・ぶどうの確率では、未計測の実戦を除外します。</p>
 <h3>4. バックアップと復元</h3>
 <p>データ管理の「バックアップを保存（JSON）」から定期的に保存してください。機種変更やデータ消失時は「バックアップファイルを選択」から復元できます。復元は現在の記録・実戦中の下書きを置き換えます。下書きもバックアップに含まれます。</p>
@@ -133,7 +133,7 @@ a.btn{text-decoration:none}
 </div></details>
 </div>
 <div class="card danger-card"><h2>全データの削除</h2><p class="note">このアプリの実戦記録・下書きと追加登録した店舗・機種を削除します。バックアップがない場合は復元できません。SlotLogなど他のアプリや端末内のバックアップファイルには影響しません。</p><button class="btn danger wide" id="clearDataBtn" type="button">すべての記録・追加名称を削除</button></div>
-<div class="card"><h2>アプリ情報</h2><p class="backup-info">PEKA NOTE　ver.1.7<br>保存済み記録：<span id="backupCount">0</span>件<br>iPhoneではSafariの共有メニューから「ホーム画面に追加」で利用できます。オフラインでの使用は初回の読み込み・キャッシュ完了後に可能です。</p></div></section>
+<div class="card"><h2>アプリ情報</h2><p class="backup-info">PEKA NOTE　ver.1.9<br>保存済み記録：<span id="backupCount">0</span>件<br>iPhoneではSafariの共有メニューから「ホーム画面に追加」で利用できます。オフラインでの使用は初回の読み込み・キャッシュ完了後に可能です。</p></div></section>
 </main>
 <nav class="nav" aria-label="メインメニュー"><div class="nav-inner">
 <button data-tab="entry" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 4l4 4M9 15l1-4 8-8 4 4-8 8-5 1Z"/></svg>入力</button>
@@ -143,14 +143,20 @@ a.btn{text-decoration:none}
 </div></nav><div class="toast" hidden id="toast" role="status" aria-live="polite"></div>
 <dialog class="share-dialog" id="shareDialog" aria-labelledby="shareTitle"><div class="share-heading"><h2 id="shareTitle">投稿をシェア</h2><button type="button" class="btn" id="shareClose">閉じる</button></div><div class="share-inner">
 <p class="note">公開したい項目を選び、文章と画像を確認してから共有してください。</p>
-<div class="share-choices"><label id="shareStoreChoice"><input type="checkbox" id="share_store">店舗名</label><label id="shareMachineNoChoice"><input type="checkbox" id="share_machineNo">台番号</label><label><input type="checkbox" id="share_diff">差枚を公開</label></div>
+<div class="share-choices"><label id="shareStoreChoice"><input type="checkbox" id="share_store">店舗名</label><label id="shareMachineNoChoice"><input type="checkbox" id="share_machineNo">台番号</label><label><input type="checkbox" id="share_diff">差枚を公開</label><label id="shareHistoryChoice" hidden><input type="checkbox" id="share_history">ボーナス履歴も共有</label></div>
 <label for="shareText">投稿文</label><textarea class="share-text" id="shareText" readonly></textarea>
 <div class="share-buttons"><a class="btn share-x" id="shareX" target="_blank" rel="noopener noreferrer">𝕏 投稿画面へ</a><button type="button" class="btn" id="shareCopy">文章をコピー</button></div>
 <p class="note">X投稿画面へは文章のみ引き継ぎます。長い文章はXで調整してください。</p>
 <h3 style="margin-top:16px">シェア画像（PNG）</h3><img id="sharePreview" class="share-preview" alt="投稿用画像プレビュー" hidden>
 <div class="share-buttons"><button type="button" id="shareNative" class="btn primary" hidden>画像を共有・保存</button><a id="shareDownload" class="btn" download="PEKA-NOTE.png" hidden>PNG保存</a></div>
 <p class="note">iPhoneは画像共有メニューの「画像を保存」、または画像を長押しして保存できます。Xで保存した画像を添付してください。端末によって共有先・保存方法が異なります。</p>
-<div id="shareStatus" class="share-status" role="status" aria-live="polite"></div>
+<section id="shareHistoryPanel" hidden>
+<h3 style="margin-top:20px">ボーナス履歴（PNG）</h3><p class="note">実戦結果に加え、こちらの画像も保存してXに添付できます。複数ページある場合はページごとに保存してください。</p>
+<div class="period-row" id="shareHistoryNav" style="margin-top:12px"><button type="button" id="shareHistoryPrev" class="btn" aria-label="前の画像">‹</button><strong id="shareHistoryPage"></strong><button type="button" id="shareHistoryNext" class="btn" aria-label="次の画像">›</button></div>
+<img id="shareHistoryPreview" class="share-preview" alt="ボーナス履歴の投稿用画像" hidden>
+<div class="share-buttons"><button type="button" class="btn primary" id="shareHistoryNative" hidden>履歴画像を共有・保存</button><a class="btn" id="shareHistoryDownload" download="PEKA-NOTE-history.png" hidden>履歴PNG保存</a></div>
+<p class="note" id="shareHistoryStatus" role="status"></p>
+</section><div id="shareStatus" class="share-status" role="status" aria-live="polite"></div>
 </div></dialog>
 <script>
 'use strict';
@@ -276,6 +282,7 @@ $('discardSession').onclick=()=>{if(confirm('実戦中の下書きを破棄し�
 
 const SHARE_URL='https://pekanote.com/', SHARE_TAGS='#ジャグラー #PEKANOTE';
 let shareSelection=null, shareImageFile=null, shareImageURL='';
+let shareHistoryPage=0,shareHistoryFile=null;const HISTORY_PAGE_SIZE=20;
 function shareModel(selection,options={},date=today()){
   const title=selection.kind==='month'?date.slice(0,4)+'年'+Number(date.slice(5,7))+'月のペカリ数':selection.kind==='year'?date.slice(0,4)+'年のペカリ数':'実戦結果';
   let model={title,meta:'',heroLabel:'',heroValue:'',heroColor:'#203e35',rows:[],notes:[],textLines:[]};
@@ -303,13 +310,20 @@ function shareModel(selection,options={},date=today()){
     add('BIG',a.measuredCount?fmt(a.big)+'回':'—','#bb3544');
     add('REG',a.measuredCount?fmt(a.reg)+'回':'—','#285ca9');
     if(options.diff)add('累計差枚',signed(a.diff)+'枚',a.diff<0?'#bb3544':'#14664b');
-    if(a.count>a.measuredCount){const note='簡易入力 '+fmt(a.count-a.measuredCount)+'件はペカリ数の集計対象外';model.notes.push(note);model.textLines.push(note)}
+  }
+  if(selection.kind==='record'&&options.history&&selection.record.events?.length){
+    const r=selection.record,lines=r.events.length<=10?r.events.map((e,i)=>(i+1)+'. '+fmt(e.g)+'G '+eventTypes[e.type]):[];
+    const base='【'+model.title+'】\n'+model.textLines.join('\n')+'\n\n'+SHARE_TAGS;
+    const extra='\nボーナス履歴\n'+lines.join('\n')+'\n終了時：'+fmt(r.tail)+'G';
+    const weight=t=>Array.from(t.normalize('NFC')).reduce((n,c)=>n+(c.codePointAt(0)<=0x7f?1:2),0);
+    if(lines.length&&weight(base+extra)+26<=280)model.textLines.push('ボーナス履歴',...lines,'終了時：'+fmt(r.tail)+'G');
+    else if(weight(base+'\nボーナス履歴：'+fmt(r.events.length)+'件')+26<=280)model.textLines.push('ボーナス履歴：'+fmt(r.events.length)+'件');
   }
   model.text='【'+model.title+'】\n'+model.textLines.join('\n')+'\n\n'+SHARE_TAGS+'\n'+SHARE_URL;
   return model;
 }
 function drawShareCard(model){
-  const canvas=document.createElement('canvas'),W=1080, H=390+(model.heroValue?184:0)+model.rows.length*100+model.notes.length*65;
+  const rowHeight=model.rowHeight||100;const canvas=document.createElement('canvas'),W=1080, H=390+(model.heroValue?184:0)+model.rows.length*rowHeight+model.notes.length*65;
   canvas.width=W;canvas.height=H;
   const ctx=canvas.getContext('2d');if(!ctx)throw Error('canvas');
   const font=(size,bold=false)=>ctx.font=(bold?'700 ':'500 ')+size+'px "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", sans-serif';
@@ -322,15 +336,43 @@ function drawShareCard(model){
   line(model.title,56,202,48,'#162b26',true,968);line(model.meta,56,255,30,'#62746e',false,968);
   let y=294;
   if(model.heroValue){rect(54,y,972,160,28,'#ffffff');line(model.heroLabel,85,y+43,28,'#62746e');line(model.heroValue,85,y+105,62,model.heroColor,true,900);y+=184}
-  if(model.rows.length){rect(54,y,972,model.rows.length*100,24,'#ffffff');for(let i=0;i<model.rows.length;i++){const row=model.rows[i],yy=y+i*100;line(row.label,84,yy+50,32,'#62746e',true,250);line(row.value,996,yy+50,39,row.color,true,650,'right');if(i!==model.rows.length-1){ctx.fillStyle='#dce5e0';ctx.fillRect(84,yy+99,912,2)}}y+=model.rows.length*100}
+  if(model.rows.length){rect(54,y,972,model.rows.length*rowHeight,24,'#ffffff');for(let i=0;i<model.rows.length;i++){const row=model.rows[i],yy=y+i*rowHeight;line(row.label,84,yy+rowHeight/2,32,'#62746e',true,250);line(row.value,996,yy+rowHeight/2,39,row.color,true,650,'right');if(i!==model.rows.length-1){ctx.fillStyle='#dce5e0';ctx.fillRect(84,yy+rowHeight-1,912,2)}}y+=model.rows.length*rowHeight}
   for(let note of model.notes){line(note,56,y+34,27,'#62746e',false,968);y+=65}
   line('pekanote.com',56,H-43,32,'#14664b',true);line('#PEKANOTE',1024,H-43,30,'#62746e',false,450,'right');
   return canvas.toDataURL('image/png');
 }
-function shareFileFromURL(url){const b=atob(url.split(',')[1]);return new File([Uint8Array.from(b,c=>c.charCodeAt(0))],'PEKA-NOTE-'+shareSelection.kind+'.png',{type:'image/png'})}
+function historyPageModel(r,page){
+  const total=Math.ceil(r.events.length/HISTORY_PAGE_SIZE),start=page*HISTORY_PAGE_SIZE;
+  const rows=r.events.slice(start,start+HISTORY_PAGE_SIZE).map((e,i)=>({label:fmt(start+i+1)+'回目',value:fmt(e.g)+' G　'+eventTypes[e.type],color:e.type.endsWith('b')?'#bb3544':'#285ca9'}));
+  const notes=['全 '+fmt(r.events.length)+'件　／　'+(page+1)+' / '+total+' ページ'];
+  if(page===total-1)notes.push('終了時：'+fmt(r.tail)+' G（最後のボーナス後）');
+  return {title:'ボーナス履歴',meta:r.date.replaceAll('-','/')+' ・ '+r.machine,rows,notes,rowHeight:70,heroValue:''};
+}
+function clearShareHistory(){
+  shareHistoryFile=null;$('shareHistoryPanel').hidden=true;$('shareHistoryPreview').hidden=true;$('shareHistoryPreview').removeAttribute('src');$('shareHistoryDownload').hidden=true;$('shareHistoryDownload').removeAttribute('href');$('shareHistoryNative').hidden=true;$('shareHistoryStatus').textContent='';
+}
+function renderShareHistory(){
+  clearShareHistory();
+  const r=shareSelection?.record;
+  if(!$('share_history').checked||!r?.events?.length)return;
+  const total=Math.ceil(r.events.length/HISTORY_PAGE_SIZE);
+  shareHistoryPage=Math.max(0,Math.min(total-1,shareHistoryPage));
+  $('shareHistoryPanel').hidden=false;$('shareHistoryNav').hidden=total===1;$('shareHistoryPage').textContent=(shareHistoryPage+1)+' / '+total;
+  $('shareHistoryPrev').disabled=shareHistoryPage===0;$('shareHistoryNext').disabled=shareHistoryPage===total-1;
+  try{
+    const url=drawShareCard(historyPageModel(r,shareHistoryPage));
+    const name='PEKA-NOTE-history-'+(shareHistoryPage+1)+'.png';
+    $('shareHistoryPreview').src=url;$('shareHistoryPreview').hidden=false;$('shareHistoryDownload').href=url;$('shareHistoryDownload').download=name;$('shareHistoryDownload').hidden=false;
+    try{shareHistoryFile=shareFileFromURL(url,name);if(navigator.share&&navigator.canShare&&navigator.canShare({files:[shareHistoryFile]}))$('shareHistoryNative').hidden=false}catch(e){}
+  }catch(e){$('shareHistoryStatus').textContent='履歴画像を作成できませんでした。'}
+}
+$('shareHistoryPrev').onclick=()=>{shareHistoryPage--;renderShareHistory()};
+$('shareHistoryNext').onclick=()=>{shareHistoryPage++;renderShareHistory()};
+$('shareHistoryNative').onclick=async()=>{if(!shareHistoryFile)return;try{await navigator.share({files:[shareHistoryFile]})}catch(e){if(e.name!=='AbortError')$('shareHistoryStatus').textContent='履歴PNG保存または画像の長押しをお試しください'}};
+function shareFileFromURL(url,name='PEKA-NOTE-'+shareSelection.kind+'.png'){const b=atob(url.split(',')[1]);return new File([Uint8Array.from(b,c=>c.charCodeAt(0))],name,{type:'image/png'})}
 function updateShare(){
   if(!shareSelection)return;
-  const opts=Object.fromEntries(['store','machineNo','diff'].map(k=>[k,$('share_'+k).checked]));
+  const opts=Object.fromEntries(['store','machineNo','diff','history'].map(k=>[k,$('share_'+k).checked]));
   const model=shareModel(shareSelection,opts);
   $('shareText').value=model.text;
   $('shareX').href='https://x.com/intent/tweet?text='+encodeURIComponent(model.text);
@@ -342,6 +384,7 @@ function updateShare(){
     $('shareDownload').href=shareImageURL;$('shareDownload').hidden=false;
     try{shareImageFile=shareFileFromURL(shareImageURL);const payload={files:[shareImageFile]};if(navigator.share&&navigator.canShare&&navigator.canShare(payload)){$('shareNative').hidden=false;$('shareNative').disabled=false}}catch(e){}
   }catch(e){$('shareStatus').textContent='画像を作成できませんでした。文章は共有できます。'}
+  renderShareHistory();
 }
 function openShare(kind,id){
   if(storageError){notify('記録を読み込めません');return}
@@ -349,13 +392,14 @@ function openShare(kind,id){
   const record=shareSelection.record;
   $('shareStoreChoice').hidden=!record?.store;$('shareMachineNoChoice').hidden=!record?.machineNo;
   for(let k of ['store','machineNo','diff'])$('share_'+k).checked=false;
+  shareHistoryPage=0;$('shareHistoryChoice').hidden=!record?.events?.length;$('share_history').checked=!!record?.events?.length;
   updateShare();$('shareDialog').showModal();
 }
 $('shareMonthBtn').onclick=()=>openShare('month');
 $('shareYearBtn').onclick=()=>openShare('year');
 $('shareClose').onclick=()=>$('shareDialog').close();
-$('shareDialog').addEventListener('close',()=>{shareSelection=null;shareImageFile=null;shareImageURL='';$('shareText').value='';$('sharePreview').removeAttribute('src');$('shareDownload').removeAttribute('href');$('shareX').removeAttribute('href')});
-for(let k of ['store','machineNo','diff'])$('share_'+k).onchange=updateShare;
+$('shareDialog').addEventListener('close',()=>{shareSelection=null;shareImageFile=null;shareImageURL='';clearShareHistory();$('shareText').value='';$('sharePreview').removeAttribute('src');$('shareDownload').removeAttribute('href');$('shareX').removeAttribute('href')});
+for(let k of ['store','machineNo','diff','history'])$('share_'+k).onchange=updateShare;
 $('shareCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('shareText').value);$('shareStatus').textContent='文章をコピーしました'}catch(e){$('shareText').focus();$('shareText').select();try{if(document.execCommand('copy')){$('shareStatus').textContent='文章をコピーしました';return}}catch(_){}$('shareStatus').textContent='選択された文章を長押ししてコピーしてください'}};
 $('shareNative').onclick=async()=>{const file=shareImageFile;if(!file)return;try{const withText={files:[file],text:$('shareText').value};const onlyFile={files:[file]};await navigator.share(navigator.canShare(withText)?withText:onlyFile);$('shareStatus').textContent='共有先の操作を確認してください'}catch(e){if(e.name!=='AbortError')$('shareStatus').textContent='画像の長押し保存、またはPNG保存をお試しください'}};
 
