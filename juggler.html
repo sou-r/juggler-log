@@ -46,7 +46,7 @@ a.btn{text-decoration:none}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="34" height="34"></div><div><strong>PEKA NOTE</strong><small>ジャグラー実戦記録</small></div></div><div class="head-tools"><span class="version">ver.2.3</span><button class="help-btn" type="button" id="helpBtn" aria-label="使い方ガイドを開く">使い方</button></div></div></header>
+<header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true"><img src="./icon-192.png" alt="" width="34" height="34"></div><div><strong>PEKA NOTE</strong><small>ジャグラー実戦記録</small></div></div><div class="head-tools"><span class="version">ver.2.4</span><button class="help-btn" type="button" id="helpBtn" aria-label="使い方ガイドを開く">使い方</button></div></div></header>
 <main>
 <div id="storageWarning" class="notice" hidden>データを読み込めませんでした。バックアップを確認してください。既存データの上書きを防ぐため、保存は停止しています。</div>
 <section id="entry" class="panel">
@@ -122,7 +122,7 @@ a.btn{text-decoration:none}
 <ol><li>入力画面で日付、店舗・機種、台番号を設定。新しい店舗・機種は「＋追加」から登録できます。</li><li>自分が遊技した総回転数を入力します。</li><li>ボーナスは「内訳入力」または「合計のみ」を選択し、回数を入力します。</li><li>ぶどう回数と差枚を入力。未計測のぶどうは空欄でOKです。マイナス差枚は数値入力後に「−」で切り替えます。</li><li>「実戦データを保存」で記録します。</li></ol>
 <h3>簡易入力</h3><p>「簡易入力」を選ぶと、店舗・機種・差枚だけで保存できます。日付は今日が初期値で変更できます。開始・終了時の台データを入力した場合は差分で回転数・ボーナスを計算します。ぶどうのみ計測した場合はぶどう確率だけに含めます。</p><h3>Xへのシェア</h3><p>ホームの今月・今年のペカリ数、または履歴の各記録にある「𝕏 シェア」をタップ。公開項目を選んで投稿文とPNG画像を確認し、X投稿画面へ移動できます。店舗名・台番号・差枚は初期状態で非公開です。画像は共有メニューまたはPNG保存から保存して添付してください。実戦モードで保存した記録はボーナス履歴も共有できます。履歴画像は20件ごとに分かれ、ページごとに保存できます。</p><h3>集計の累計差枚</h3><p>累計差枚は集計画面で確認できます。「非表示」を押すと、累計差枚・グラフ・機種別と店舗別の差枚欄を非表示にできます。設定は端末内に保存されます。履歴の個別差枚とシェアの公開設定には影響しません。</p><h3>遊技中の実戦モード</h3><p>台を設定して開始し、ボーナスごとに前回からのG数と種類を記録します。初回は自分の遊技開始から数えます。全入力方式で打ち始め時の台データ（G・BIG・REG）を任意で記録できます。打ち終わり時の台の累計G・BIG・REGも入力すると自分の遊技分を差分で自動計算します。実戦モードの履歴が一部の場合は、差分を優先し未記録分の内訳は集計しません。ぶどう推移は1,000Gごと・100個ごと・任意G数ごとに記録し、区間と累計の確率を表示します。目安は自動表示され、実際の累計G数と個数も指定できます。履歴やXシェアで推移グラフを確認できます。下書きは自動保存。終了時は最後のボーナス以降のG数と差枚を入力して保存すると、履歴と集計に反映されます。</p><h3>3. 履歴・収支集計</h3>
 <p>「履歴」で過去の記録を確認・編集・削除できます。編集中も入力方式を切り替えられ、ボーナス履歴・ぶどう推移を修正できます。「集計」では月間・年間・全期間や店舗・機種別の差枚、回数、確率を表示します。内訳・ぶどうの確率では、未計測の実戦を除外します。</p>
-<h3>マイレコード・振り返り</h3><p>集計期間・機種・店舗の条件に応じて日別の記録、当選間隔の分布を表示します。月間・年間では振り返り画像を作成できます。演出コレクションは集計画面上部から開けます。</p><h3>4. バックアップと復元</h3>
+<h3>マイレコード・振り返り</h3><p>集計期間・機種・店舗の条件に応じて日別の記録、当選間隔の分布を表示します。月間・年間では振り返り画像を作成できます。演出コレクションは集計画面上部から開けます。保存した演出の「X シェア」から、演出名・機種・日付を含む投稿文と写真付き画像を作成できます。写真やメモの公開は選択できます。</p><h3>4. バックアップと復元</h3>
 <p>データ管理の「バックアップを保存（JSON）」から定期的に保存してください。機種変更やデータ消失時は「バックアップファイルを選択」から復元できます。復元は現在の記録・実戦中の下書きを置き換えます。下書き・演出コレクション（写真を含む）もバックアップに含まれます。旧版のバックアップを復元すると演出コレクションは空になります。</p>
 <h3>5. アプリの更新</h3>
 <p>インターネット接続中にアプリを開き直すと更新を取得できます。更新前や機種変更前はバックアップを推奨します。</p>
@@ -147,7 +147,7 @@ a.btn{text-decoration:none}
 </div></details>
 </div>
 <div class="card danger-card"><h2>全データの削除</h2><p class="note">このアプリの実戦記録・下書き・演出コレクションと追加登録した店舗・機種を削除します。バックアップがない場合は復元できません。SlotLogなど他のアプリや端末内のバックアップファイルには影響しません。</p><button class="btn danger wide" id="clearDataBtn" type="button">すべての記録・追加名称を削除</button></div>
-<div class="card"><h2>アプリ情報</h2><p class="backup-info">PEKA NOTE　ver.2.3<br>保存済み記録：<span id="backupCount">0</span>件<br>iPhoneではSafariの共有メニューから「ホーム画面に追加」で利用できます。オフラインでの使用は初回の読み込み・キャッシュ完了後に可能です。</p></div></section>
+<div class="card"><h2>アプリ情報</h2><p class="backup-info">PEKA NOTE　ver.2.4<br>保存済み記録：<span id="backupCount">0</span>件<br>iPhoneではSafariの共有メニューから「ホーム画面に追加」で利用できます。オフラインでの使用は初回の読み込み・キャッシュ完了後に可能です。</p></div></section>
 </main>
 <nav class="nav" aria-label="メインメニュー"><div class="nav-inner">
 <button data-tab="entry" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-7M16 4l4 4M9 15l1-4 8-8 4 4-8 8-5 1Z"/></svg>入力</button>
@@ -157,7 +157,7 @@ a.btn{text-decoration:none}
 </div></nav><div class="toast" hidden id="toast" role="status" aria-live="polite"></div>
 <dialog class="share-dialog" id="shareDialog" aria-labelledby="shareTitle"><div class="share-heading"><h2 id="shareTitle">投稿をシェア</h2><button type="button" class="btn" id="shareClose">閉じる</button></div><div class="share-inner">
 <p class="note">公開したい項目を選び、文章と画像を確認してから共有してください。</p>
-<div class="share-choices"><label id="shareStoreChoice"><input type="checkbox" id="share_store">店舗名</label><label id="shareMachineNoChoice"><input type="checkbox" id="share_machineNo">台番号</label><label><input type="checkbox" id="share_diff">差枚を公開</label><label id="shareHistoryChoice" hidden><input type="checkbox" id="share_history">ボーナス履歴も共有</label><label id="shareGrapeChoice" hidden><input type="checkbox" id="share_grape">ぶどう推移も共有</label></div>
+<div class="share-choices"><label id="shareStoreChoice"><input type="checkbox" id="share_store">店舗名</label><label id="shareMachineNoChoice"><input type="checkbox" id="share_machineNo">台番号</label><label id="shareDiffChoice"><input type="checkbox" id="share_diff">差枚を公開</label><label id="shareHistoryChoice" hidden><input type="checkbox" id="share_history">ボーナス履歴も共有</label><label id="shareGrapeChoice" hidden><input type="checkbox" id="share_grape">ぶどう推移も共有</label><label id="sharePremiumPhotoChoice" hidden><input type="checkbox" id="share_premiumPhoto">写真を公開</label><label id="sharePremiumMemoChoice" hidden><input type="checkbox" id="share_premiumMemo">メモを公開</label></div>
 <label for="shareText">投稿文</label><textarea class="share-text" id="shareText" readonly></textarea>
 <div class="share-buttons"><a class="btn share-x" id="shareX" target="_blank" rel="noopener noreferrer">𝕏 投稿画面へ</a><button type="button" class="btn" id="shareCopy">文章をコピー</button></div>
 <p class="note">X投稿画面へは文章のみ引き継ぎます。長い文章はXで調整してください。</p>
@@ -380,9 +380,9 @@ $('finishSession').onclick=finishSession;
 $('discardSession').onclick=()=>{if(confirm('実戦中の下書きを破棄しますか？ 保存済みの記録には影響しません。')&&commitDraft(null)){setEntryMode('normal',true);resetForm();notify('下書きを破棄しました')}};
 
 const SHARE_URL='https://pekanote.com/', SHARE_TAGS='#ジャグラー #PEKANOTE';
-let shareSelection=null, shareImageFile=null, shareImageURL='';
+let shareSelection=null, shareImageFile=null, shareImageURL='', shareRenderToken=0;
 let shareHistoryPage=0,shareHistoryFile=null;const HISTORY_PAGE_SIZE=20;
-function shareModel(selection,options={},date=today()){if(selection.kind==='report')return reportModel(selection,options);
+function shareModel(selection,options={},date=today()){if(selection.kind==='premium')return premiumShareModel(selection.premium,options);if(selection.kind==='report')return reportModel(selection,options);
   const title=selection.kind==='month'?date.slice(0,4)+'年'+Number(date.slice(5,7))+'月のペカリ数':selection.kind==='year'?date.slice(0,4)+'年のペカリ数':'実戦結果';
   let model={title,meta:'',heroLabel:'',heroValue:'',heroColor:'#203e35',rows:[],notes:[],textLines:[]};
   const add=(label,value,color='#203e35')=>{model.rows.push({label,value,color});model.textLines.push(label+'：'+value)};
@@ -474,36 +474,76 @@ function clearShareGrape(){shareGrapeFile=null;$('shareGrapePanel').hidden=true;
 function drawGrapeShare(r){let c=document.createElement('canvas');c.width=1080;c.height=850;let ctx=c.getContext('2d'),g=grapeGraph(r.grapePoints);const text=(t,x,y,size,color='#203e35',align='left')=>{ctx.font='600 '+size+'px "Hiragino Sans","Noto Sans CJK JP",sans-serif';ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(String(t),x,y,960)};ctx.fillStyle='#eef2ef';ctx.fillRect(0,0,1080,850);ctx.fillStyle='#142e2a';ctx.fillRect(0,0,1080,132);text('PEKA NOTE',52,60,50,'#fff');text('ジャグラー実戦記録',52,105,26,'#b8d2c5');text('ぶどう確率推移',52,182,48);text(r.date.replaceAll('-','/')+' ・ '+r.machine,52,240,30,'#62746e');let last=r.grapePoints.at(-1);text(fmt(last.g)+'G　'+fmt(last.n)+'個　'+rate(last.g,last.n,3),52,302,37);ctx.fillStyle='#fff';ctx.fillRect(52,350,976,392);text('累計確率',90,385,28,'#25664e');text('区間確率',300,385,28,'#315eb0');text('1/○○',960,385,24,'#62746e','right');if(g){let X=r=>170+790*r.g/g.maxG,Y=v=>425+260*(g.hi-v)/(g.hi-g.lo);for(let t of [0,.25,.5,.75,1]){let v=g.lo+(g.hi-g.lo)*t,y=Y(v);ctx.fillStyle='#dce5e0';ctx.fillRect(170,y,790,2);text(v.toFixed(2),155,y,24,'#62746e','right')}for(let [k,color] of [['total','#25664e'],['interval','#315eb0']]){ctx.strokeStyle=color;ctx.lineWidth=5;ctx.beginPath();let pen=false;for(let r of g.rows){if(r[k]===null){pen=false;continue}let x=X(r),y=Y(r[k]);if(pen)ctx.lineTo(x,y);else ctx.moveTo(x,y);pen=true}ctx.stroke();ctx.fillStyle=color;for(let r of g.rows)if(r[k]!==null){ctx.beginPath();ctx.arc(X(r),Y(r[k]),5,0,Math.PI*2);ctx.fill()}}text('0G',170,715,25,'#62746e');text(fmt(g.maxG)+'G',960,715,25,'#62746e','right')}else text('ぶどう当選なし・確率は未算出',90,550,34);text('pekanote.com',52,800,32,'#14664b');text('#PEKANOTE',1028,800,30,'#62746e','right');return c.toDataURL('image/png')}
 function renderShareGrape(){clearShareGrape();let r=shareSelection?.record;if(!$('share_grape').checked||!r?.grapePoints?.length)return;$('shareGrapePanel').hidden=false;try{let url=drawGrapeShare(r);$('shareGrapePreview').src=url;$('shareGrapeDownload').href=url;try{shareGrapeFile=shareFileFromURL(url,'PEKA-NOTE-grape.png');$('shareGrapeNative').hidden=!(navigator.share&&navigator.canShare&&navigator.canShare({files:[shareGrapeFile]}))}catch(e){}}catch(e){$('shareGrapeStatus').textContent='画像を作成できませんでした。'}}
 $('shareGrapeNative').onclick=async()=>{if(!shareGrapeFile)return;try{await navigator.share({files:[shareGrapeFile]})}catch(e){if(e.name!=='AbortError')$('shareGrapeStatus').textContent='PNG保存をお試しください'}};
+function premiumShareModel(p,opts={}){
+  const weight=t=>Array.from(t).reduce((n,c)=>n+(c.codePointAt(0)<=127?1:2),0);
+  const clip=(t,max)=>{if(weight(t)<=max)return t;let a='',n=0;for(let c of t){let w=weight(c);if(n+w>max-2)return a+'…';a+=c;n+=w}return a};
+  const tail='\n\n'+SHARE_TAGS+'\n'+SHARE_URL;
+  let text='【プレミア演出コレクション】\n'+p.date.replaceAll('-','/')+'\n機種：'+clip(p.machine.replace(/\s+/g,' '),60)+'\n演出：'+clip(p.name.replace(/\s+/g,' '),76);
+  if(opts.premiumMemo&&p.memo){let remaining=280-weight(text+'\nメモ：\n\n'+SHARE_TAGS+'\n')-23;if(remaining>=6)text+='\nメモ：'+clip(p.memo.replace(/\s+/g,' '),remaining)}
+  return {title:'プレミア演出コレクション',name:p.name,machine:p.machine,date:p.date.replaceAll('-','/'),photo:opts.premiumPhoto?p.photo:'',memo:opts.premiumMemo?p.memo:'',text:text+tail};
+}
+async function drawPremiumShare(model){
+  const c=document.createElement('canvas'),W=1080;c.width=W;c.height=200;
+  let ctx=c.getContext('2d');if(!ctx)throw Error('canvas');
+  const font=(size,bold=false)=>{ctx.font=(bold?'700 ':'500 ')+size+'px "Hiragino Sans","Noto Sans CJK JP","Noto Sans JP",sans-serif'};
+  const wrap=(value,size,bold,max=900)=>{font(size,bold);let lines=[];for(const para of String(value).split(/\r?\n/)){let line='';for(const ch of para){if(line&&ctx.measureText(line+ch).width>max){lines.push(line);line=ch}else line+=ch}lines.push(line)}return lines};
+  const name=wrap(model.name.replace(/\s+/g,' '),52,true),machine=wrap(model.machine.replace(/\s+/g,' '),34,false),memo=model.memo?wrap(model.memo,33,false):[];
+  // Bound the size for unusually long multiline memos; all other strings are short.
+  if(memo.length>22){memo.length=22;memo[21]='…（続きは記録画面で確認）'}
+  let img=null,photoH=0,photoW=0;
+  if(model.photo){img=new Image();img.src=model.photo;await img.decode();let iw=img.naturalWidth||img.width,ih=img.naturalHeight||img.height;if(!iw||!ih)throw Error('photo');let scale=Math.min(940/iw,960/ih);photoW=Math.round(iw*scale);photoH=Math.round(ih*scale)}
+  let H=366+name.length*64+machine.length*47+(img?photoH+54:0)+(memo.length?memo.length*44+94:0);
+  c.height=H;ctx=c.getContext('2d');
+  const line=(t,x,y,size,color,bold=false,align='left')=>{font(size,bold);ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='middle';ctx.fillText(t,x,y)};
+  const rect=(x,y,w,h,r,fill)=>{ctx.fillStyle=fill;ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();ctx.fill()};
+  ctx.fillStyle='#eef2ef';ctx.fillRect(0,0,W,H);ctx.fillStyle='#142e2a';ctx.fillRect(0,0,W,146);
+  rect(54,34,78,78,18,'#294c40');line('P',93,75,56,'#c0efce',true,'center');line('PEKA NOTE',154,60,43,'#fff',true);line('ジャグラー実戦記録',154,107,25,'#b8d2c5');
+  line(model.title,54,204,43,'#203e35',true);line(model.date,54,260,32,'#62746e');
+  let y=310;for(let t of name){line(t,54,y,52,'#203e35',true);y+=64}
+  for(let t of machine){line(t,54,y,34,'#62746e');y+=47}
+  if(img){y+=10;rect(54,y,972,photoH+32,24,'#fff');ctx.drawImage(img,(W-photoW)/2,y+16,photoW,photoH);y+=photoH+44}
+  if(memo.length){rect(54,y+6,972,memo.length*44+76,24,'#fff');line('メモ',82,y+39,29,'#62746e',true);let my=y+88;for(const t of memo){line(t,82,my,33,'#203e35');my+=44}y+=memo.length*44+94}
+  line('pekanote.com',54,H-32,30,'#14664b',true);line('#PEKANOTE',1026,H-32,28,'#62746e',false,'right');
+  return c.toDataURL('image/png');
+}
+function installShareImage(url){
+  shareImageURL=url;$('sharePreview').src=url;$('sharePreview').hidden=false;
+  $('shareDownload').href=url;$('shareDownload').download='PEKA-NOTE-'+shareSelection.kind+'.png';$('shareDownload').hidden=false;
+  try{shareImageFile=shareFileFromURL(url);const payload={files:[shareImageFile]};if(navigator.share&&navigator.canShare&&navigator.canShare(payload)){$('shareNative').hidden=false;$('shareNative').disabled=false}}catch(e){}
+}
 function updateShare(){
   if(!shareSelection)return;
-  const opts=Object.fromEntries(['store','machineNo','diff','history'].map(k=>[k,$('share_'+k).checked]));
+  const token=++shareRenderToken;
+  const opts=Object.fromEntries(['store','machineNo','diff','history','premiumPhoto','premiumMemo'].map(k=>[k,$('share_'+k).checked]));
   const model=shareModel(shareSelection,opts);
   $('shareText').value=model.text;
   $('shareX').href='https://x.com/intent/tweet?text='+encodeURIComponent(model.text);
   $('shareStatus').textContent='';
   shareImageFile=null;shareImageURL='';$('sharePreview').hidden=true;$('shareDownload').hidden=true;$('shareNative').disabled=true;$('shareNative').hidden=true;
   $('sharePreview').removeAttribute('src');$('shareDownload').removeAttribute('href');
-  try{
-    shareImageURL=drawShareCard(model);$('sharePreview').src=shareImageURL;$('sharePreview').hidden=false;
-    $('shareDownload').href=shareImageURL;$('shareDownload').hidden=false;
-    try{shareImageFile=shareFileFromURL(shareImageURL);const payload={files:[shareImageFile]};if(navigator.share&&navigator.canShare&&navigator.canShare(payload)){$('shareNative').hidden=false;$('shareNative').disabled=false}}catch(e){}
-  }catch(e){$('shareStatus').textContent='画像を作成できませんでした。文章は共有できます。'}
+  if(shareSelection.kind==='premium'){
+    clearShareHistory();clearShareGrape();$('shareStatus').textContent='画像を作成中…';
+    return drawPremiumShare(model).then(url=>{if(token!==shareRenderToken||!shareSelection)return;installShareImage(url);$('shareStatus').textContent=''}).catch(()=>{if(token===shareRenderToken&&shareSelection)$('shareStatus').textContent='画像を作成できませんでした。写真の公開をオフにすると再作成できます。文章は共有できます。'});
+  }
+  try{installShareImage(drawShareCard(model))}catch(e){$('shareStatus').textContent='画像を作成できませんでした。文章は共有できます。'}
   renderShareHistory();renderShareGrape();
 }
 function openShare(kind,id){
-  if(storageError){notify('記録を読み込めません');return}
-  if(kind==='record'){const r=records.find(x=>x.id===id);if(!r)return;shareSelection={kind,record:r}}else if(kind==='month'||kind==='year'){shareSelection={kind}}else if(kind==='report'&&period!=='all'){shareSelection={kind,list:filtered().slice(),title:$('periodName').textContent};if(!shareSelection.list.length)return}else return;
-  const record=shareSelection.record;
+  if(kind==='premium'?premiumError:storageError){notify('記録を読み込めません');return}
+  if(kind==='premium'){const p=premium.find(x=>x.id===id);if(!p)return;shareSelection={kind,premium:p}}else if(kind==='record'){const r=records.find(x=>x.id===id);if(!r)return;shareSelection={kind,record:r}}else if(kind==='month'||kind==='year'){shareSelection={kind}}else if(kind==='report'&&period!=='all'){shareSelection={kind,list:filtered().slice(),title:$('periodName').textContent};if(!shareSelection.list.length)return}else return;
+  const record=shareSelection.record,p=shareSelection.premium;
+  $('shareDiffChoice').hidden=!!p;$('sharePremiumPhotoChoice').hidden=!p?.photo;$('sharePremiumMemoChoice').hidden=!p?.memo;
+  $('share_premiumPhoto').checked=!!p?.photo;$('share_premiumMemo').checked=false;
   $('shareStoreChoice').hidden=!record?.store;$('shareMachineNoChoice').hidden=!record?.machineNo;
   for(let k of ['store','machineNo','diff'])$('share_'+k).checked=false;
   shareHistoryPage=0;$('shareHistoryChoice').hidden=!record?.events?.length;$('share_history').checked=!!record?.events?.length;
-  $('shareGrapeChoice').hidden=!record?.grapePoints?.length;$('share_grape').checked=!!record?.grapePoints?.length;updateShare();$('shareDialog').showModal();
+  $('shareGrapeChoice').hidden=!record?.grapePoints?.length;$('share_grape').checked=!!record?.grapePoints?.length;const result=updateShare();if(!$('shareDialog').open)$('shareDialog').showModal();return result;
 }
 $('shareMonthBtn').onclick=()=>openShare('month');
 $('shareYearBtn').onclick=()=>openShare('year');
 $('shareClose').onclick=()=>$('shareDialog').close();
-$('shareDialog').addEventListener('close',()=>{shareSelection=null;shareImageFile=null;shareImageURL='';clearShareHistory();clearShareGrape();$('shareText').value='';$('sharePreview').removeAttribute('src');$('shareDownload').removeAttribute('href');$('shareX').removeAttribute('href')});
-for(let k of ['store','machineNo','diff','history','grape'])$('share_'+k).onchange=updateShare;
+$('shareDialog').addEventListener('close',()=>{shareRenderToken++;shareSelection=null;shareImageFile=null;shareImageURL='';clearShareHistory();clearShareGrape();$('shareText').value='';$('sharePreview').removeAttribute('src');$('shareDownload').removeAttribute('href');$('shareX').removeAttribute('href')});
+for(let k of ['store','machineNo','diff','history','grape','premiumPhoto','premiumMemo'])$('share_'+k).onchange=updateShare;
 $('shareCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('shareText').value);$('shareStatus').textContent='文章をコピーしました'}catch(e){$('shareText').focus();$('shareText').select();try{if(document.execCommand('copy')){$('shareStatus').textContent='文章をコピーしました';return}}catch(_){}$('shareStatus').textContent='選択された文章を長押ししてコピーしてください'}};
 $('shareNative').onclick=async()=>{const file=shareImageFile;if(!file)return;try{const withText={files:[file],text:$('shareText').value};const onlyFile={files:[file]};await navigator.share(navigator.canShare(withText)?withText:onlyFile);$('shareStatus').textContent='共有先の操作を確認してください'}catch(e){if(e.name!=='AbortError')$('shareStatus').textContent='画像の長押し保存、またはPNG保存をお試しください'}};
 
@@ -515,13 +555,13 @@ try{let raw=localStorage.getItem(PK);if(raw!==null){let list=JSON.parse(raw);if(
 function commitPremium(next){if(premiumError){notify('コレクションの読み込みに失敗しました。バックアップから復元してください');return false}try{if(!validPremium(next))throw Error();localStorage.setItem(PK,JSON.stringify(next));premium=next;return true}catch(e){notify('保存できません。入力内容・端末の空き容量を確認してください');return false}}
 function clearPremiumForm(){photoToken++;photoBusy=false;premiumEdit=null;premiumPhoto='';$('premiumForm').reset();$('premiumDate').value=today();$('premiumSave').disabled=false;$('premiumSave').textContent='記録を保存';$('premiumCancel').hidden=true;renderPremiumPhoto()}
 function renderPremiumPhoto(){$('premiumPhotoPreview').hidden=!premiumPhoto;if(premiumPhoto)$('premiumPhotoPreview').src=premiumPhoto;else $('premiumPhotoPreview').removeAttribute('src');$('premiumRemovePhoto').hidden=!premiumPhoto}
-function renderPremium(){fillOptions($('premiumMachineFilter'),uniq(premium.map(p=>p.machine)),'すべて');$('premiumMachineOptions').innerHTML=uniq([...machinesDefault,...records.map(r=>r.machine),...premium.map(p=>p.machine)]).map(n=>'<option value="'+esc(n)+'"></option>').join('');let q=$('premiumMachineFilter').value,items=premium.filter(p=>!q||p.machine===q).slice().sort((a,b)=>b.date.localeCompare(a.date));$('premiumCount').textContent=fmt(items.length)+'件';$('premiumList').innerHTML=premiumError?'<p class="note">記録を読み込めません。復元をご利用ください。</p>':items.length?items.map(p=>'<article class="moment"><div class="section-head"><strong>'+esc(p.name)+'</strong><span class="muted">'+esc(p.date)+'</span></div><p class="muted">'+esc(p.machine)+'</p>'+(p.photo?'<img class="moment-photo" src="'+esc(p.photo)+'" alt="保存した写真" loading="lazy">':'')+(p.memo?'<p class="moment-memo">'+esc(p.memo)+'</p>':'')+'<div class="actions"><button type="button" class="btn" data-premium-edit="'+esc(p.id)+'">編集</button><button type="button" class="btn danger" data-premium-delete="'+esc(p.id)+'">削除</button></div></article>').join(''):'<p class="note">まだ記録はありません。</p>'}
+function renderPremium(){fillOptions($('premiumMachineFilter'),uniq(premium.map(p=>p.machine)),'すべて');$('premiumMachineOptions').innerHTML=uniq([...machinesDefault,...records.map(r=>r.machine),...premium.map(p=>p.machine)]).map(n=>'<option value="'+esc(n)+'"></option>').join('');let q=$('premiumMachineFilter').value,items=premium.filter(p=>!q||p.machine===q).slice().sort((a,b)=>b.date.localeCompare(a.date));$('premiumCount').textContent=fmt(items.length)+'件';$('premiumList').innerHTML=premiumError?'<p class="note">記録を読み込めません。復元をご利用ください。</p>':items.length?items.map(p=>'<article class="moment"><div class="section-head"><strong>'+esc(p.name)+'</strong><span class="muted">'+esc(p.date)+'</span></div><p class="muted">'+esc(p.machine)+'</p>'+(p.photo?'<img class="moment-photo" src="'+esc(p.photo)+'" alt="保存した写真" loading="lazy">':'')+(p.memo?'<p class="moment-memo">'+esc(p.memo)+'</p>':'')+'<button type="button" class="btn share-x wide" data-premium-share="'+esc(p.id)+'">𝕏 シェア</button><div class="actions"><button type="button" class="btn" data-premium-edit="'+esc(p.id)+'">編集</button><button type="button" class="btn danger" data-premium-delete="'+esc(p.id)+'">削除</button></div></article>').join(''):'<p class="note">まだ記録はありません。</p>'}
 $('premiumPhoto').onchange=async()=>{const f=$('premiumPhoto').files?.[0];if(!f)return;let token=++photoToken;photoBusy=true;$('premiumSave').disabled=true;try{if(f.size>20*1024*1024)throw Error();let url=URL.createObjectURL(f),img=new Image();try{img.src=url;await img.decode();let scale=Math.min(1,640/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(img.width*scale));c.height=Math.max(1,Math.round(img.height*scale));let ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(img,0,0,c.width,c.height);let data=c.toDataURL('image/jpeg',0.72);if(data.length>200000)data=c.toDataURL('image/jpeg',0.4);if(data.length>200000||!data.startsWith('data:image/jpeg;base64,'))throw Error();if(token===photoToken){premiumPhoto=data;renderPremiumPhoto()}}finally{URL.revokeObjectURL(url)}}catch(e){if(token===photoToken)notify('写真を読み込めません。JPEGまたはPNGの写真をお試しください')}finally{if(token===photoToken){photoBusy=false;$('premiumSave').disabled=false;$('premiumPhoto').value=''}}};
 $('premiumRemovePhoto').onclick=()=>{photoToken++;photoBusy=false;$('premiumSave').disabled=false;premiumPhoto='';$('premiumPhoto').value='';renderPremiumPhoto()};
 $('premiumForm').addEventListener('submit',e=>{e.preventDefault();if(photoBusy)return;let p={id:premiumEdit||globalThis.crypto?.randomUUID?.()||Date.now()+'-'+Math.random(),date:$('premiumDate').value,machine:$('premiumMachine').value.trim(),name:$('premiumName').value.trim(),memo:$('premiumMemo').value.trim(),photo:premiumPhoto};if(!validPremium([p])){notify('日付・機種・演出名を確認してください');return}let next=premiumEdit?premium.map(x=>x.id===premiumEdit?p:x):[...premium,p];if(commitPremium(next)){clearPremiumForm();renderPremium();notify('演出を保存しました')}});
 $('premiumCancel').onclick=()=>{if(confirm('編集中の内容を取り消しますか？'))clearPremiumForm()};
 $('premiumMachineFilter').onchange=renderPremium;
-$('premiumList').onclick=e=>{let b=e.target.closest('button');if(!b)return;let id=b.dataset.premiumEdit||b.dataset.premiumDelete,p=premium.find(x=>x.id===id);if(!p)return;if(b.dataset.premiumDelete){if(confirm('この演出記録を削除しますか？')&&commitPremium(premium.filter(x=>x.id!==id))){if(premiumEdit===id)clearPremiumForm();renderPremium()}return}if(premiumEdit&&premiumEdit!==id&&!confirm('編集中の内容を取り消しますか？'))return;clearPremiumForm();premiumEdit=id;for(let k of ['Date','Machine','Name','Memo'])$('premium'+k).value=p[k.toLowerCase()];premiumPhoto=p.photo;renderPremiumPhoto();$('premiumSave').textContent='変更を保存';$('premiumCancel').hidden=false;$('premiumForm').scrollIntoView({behavior:'smooth',block:'start'})};
+$('premiumList').onclick=e=>{let b=e.target.closest('button');if(!b)return;let id=b.dataset.premiumEdit||b.dataset.premiumDelete||b.dataset.premiumShare,p=premium.find(x=>x.id===id);if(!p)return;if(b.dataset.premiumShare)return openShare('premium',id);if(b.dataset.premiumDelete){if(confirm('この演出記録を削除しますか？')&&commitPremium(premium.filter(x=>x.id!==id))){if(premiumEdit===id)clearPremiumForm();renderPremium()}return}if(premiumEdit&&premiumEdit!==id&&!confirm('編集中の内容を取り消しますか？'))return;clearPremiumForm();premiumEdit=id;for(let k of ['Date','Machine','Name','Memo'])$('premium'+k).value=p[k.toLowerCase()];premiumPhoto=p.photo;renderPremiumPhoto();$('premiumSave').textContent='変更を保存';$('premiumCancel').hidden=false;$('premiumForm').scrollIntoView({behavior:'smooth',block:'start'})};
 $('openPremium').onclick=()=>showTab('premium');$('premiumBack').onclick=()=>showTab('summary');
 
 function retrospective(list){
